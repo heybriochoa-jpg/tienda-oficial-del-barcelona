@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario </title>
+  
+  <style>
+
+      body {
+            font-family:Tahoma;
+            margin: 0;
+            padding: 0;
+            background:red;
+           }
+ 
+      header{
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                              url('logo.jpg'); 
+            background-position: center;
+            padding: 100px 20px;
+           }
+
+      header h1{
+            margin: 0;
+            font-size: 50px;
+            color:yellow;
+            text-align: center;
+            }
+
+      .contenedor{
+            width: 500px;
+            border-radius:20px;
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            position: relative; 
+            margin: -50px auto 50px;
+            background:blue;
+            }
+
+       main h2 {
+            text-align: center;
+            color: yellow;
+            margin-bottom: 30px;
+           }
+
+        .formulario {
+            margin-bottom: 20px;
+        }
+
+         label {
+            display: block;
+            margin-bottom: 8px;
+            color: yellow;
+             }
+
+        input[type="text"],
+        input[type="tel"],
+        input[type="email"],
+
+         textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size:16px;
+           }
+ 
+        input:focus,
+       textarea:focus {
+                  border-color:#004a99;
+                  outline: none;
+                  box-shadow: 0 0 5px rgba(0, 74, 153, 0.2);
+                }
+
+        .boton-enviar {
+            background-color: #4169E1;
+            color: yellow;
+            border: none;
+            padding: 15px 20px;
+            font-size: 18px;
+            border-radius: 4px;
+            width: 100%;
+         }
+
+           main{
+         max-height:600px;
+         background-image:url("fondo.jpg");
+         background-size:cover;
+         background-position:center;
+         display:flex;
+         align-items:center;
+         justify-content:center;
+         }
+
+
+        footer{
+              background-image:url("blaugrana.jpg");
+             background-size:cover;
+             background-psition:center;
+             padding:30px;
+            }
+
+       footer p{
+              text-align:center;
+              color:yellow;
+              font-family:verdana;
+              font-size:20px;
+              }
+          
+
+
+</style>
+</head>
+<Body>
+<header>
+<h1> Compre su jersey</h1>
+</header>
+ <main>
+   <div class="contenedor">
+        <h2>Personalice su camiseta</h2>
+        
+        <form action="https://formspree.io/f/TU_ID_DE_FORMSPREE" method="POST">
+            
+            <div class="formulario">
+                <label for="nombre">Nombre que llevara la camiseta:</label>
+                <input type="text" id="nombre" name="nombre">
+            </div>
+
+            <div class="formulario">
+                <label for="numero">Número del dorsal:</label>
+                <input type="tel" id="telefono" name="telefono">
+            </div>
+
+            <div class="formulario">
+                <label for="talla">Talla:</label>
+                <input type="text" id="talla" name="talla">
+            </div>
+
+            <div class="formulario">
+                <label for="sugerencias">Sugerencias o Comentarios:</label>
+                <textarea id="sugerencias" name="sugerencias"></textarea>
+            </div>
+
+            <button type="submit" class="boton-enviar">Enviar Datos</button>
+
+        </form>
+    </div>
+</main>
+<footer>
+<p>Visita todas nuestras tiendas oficiales</p>
+<p>&copy Derechos reservados </p>
+<center>
+ <a href="file:///C:/Users/jorge/OneDrive/Documentos/proyecto_final/index.html" target="_blank">VOLVER</a>
+</center>
+
+</footer>
+
+</Body>
+</html>

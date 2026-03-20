@@ -1,0 +1,233 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+ <title>Tienda deportiva oficial del FC Barcelona</title> 
+
+ <style>
+
+     * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+
+    body{
+        font-family: Arial; 
+        margin: 0; 
+        background-color:red; 
+        }
+
+
+    header{ 
+          background-image:url("logo.jpg"); 
+          background-size:cover; 
+          background-position: center;       
+          padding: 90px 90px;         
+         }
+
+     header h1{
+            color:yellow; 
+            text-align:center;
+            font-family:gota;
+             font-size:35px;
+            }
+
+      header h3{
+             color:yellow; 
+             text-align:center;
+             font-family:gota;
+             font-size:20px;
+            }
+
+
+      nav{ 
+        background-color:blue;
+        text-align: center;
+        }
+
+        nav a{ 
+             color: white; 
+             text-decoration: none; 
+             padding: 25px; 
+             display: inline-block;
+             }
+
+       nav a:hover{ 
+                 background-color: yellow; 
+                 color: red; 
+                 }
+
+        .enlaces{
+                display: inline-block; 
+                position: relative; 
+                 }
+
+        .enlaces-content{ 
+                        display: none; 
+                        position: absolute; 
+                        background-color: blue;
+                       }
+
+        .enlaces-content a{ 
+                          display: block; 
+                          }
+
+        .enlaces:hover .enlaces-content{ 
+                                       display: block; 
+                                        }  
+
+
+           .contenedor{
+                     display:flex;
+                     padding: 20px;
+                     }
+
+          main{ 
+             padding: 50px;  
+            }
+
+            main h1{
+                   text-align:center;
+                   color:yellow;
+                   font-family:Verdana;
+                   }
+
+            main h3{
+                   text-align:center;
+                   color:lightblue;
+                   font-family:Verdana;
+                   }
+
+
+            main h4{
+                  text-align:justify;
+                  margin:0 auto;
+                  color:lightblue;
+                  font-family:Verdana;
+                  }
+
+
+
+              .imagenes{
+                      padding:40px;
+                      display:grid;
+                      grid-template-columns: repeat(3,1fr);
+                      gap:25px;
+                      max-width:1000;
+                      margin:auto;
+                      }
+
+               .contenedor-imagenes{
+                                text-align:center;
+                                }
+
+               .contenedor-imagenes img{
+                        width:210px;
+                        border-radius:20px;
+                        height:250px;
+                        object-fit:cover;
+                        }
+
+               .contenedor-imagenes p{
+                      margin-top:8px;
+                      font-size:14px;
+                      font-family:Verdana;
+                      color:lightblue;
+                     }
+ 
+               .contenedor-imagenes:hover{
+                         transform: translateY(-8px);
+                         box-shadow:0 10px 20px rgba(0,0,0,0.2);
+                         }
+
+              .contenedor-imagenes:hover img{
+                          transform: scale(1.08);
+                        }       
+
+              .contenedor-imagenes:hover p{
+                         color:yellow;
+                          }                
+
+         footer{ 
+              background-image: url("blaugrana.jpg");
+              background-size:cover; 
+              background-position: center;        
+              padding: 20px; 
+              font-size: 20px;
+             }
+
+          footer p{
+                color: yellow; 
+                text-align: center;
+                font-family:Verdana;
+                 }
+
+     
+
+       
+  </style> 
+  </head> 
+
+ <body> 
+
+  <header>
+      <h1>Tienda en linea FC Barcelona</h1> 
+      <h3>Més que un club</h3>
+  </header>
+
+   <nav> 
+      <a href="file:///C:/Users/jorge/OneDrive/Documentos/proyecto_final/galeria.html" target="_blank">Jersey</a>
+
+      <div class="enlaces">
+         <a href="#">Contenido</a> 
+         <div class="enlaces-content"> 
+             <a href="file:///C:/Users/jorge/OneDrive/Documentos/proyecto_final/audio.html" target="_blank">Un audio</a> 
+             <a href="file:///C:/Users/jorge/OneDrive/Documentos/proyecto_final/video.html" target="_blank">Un video</a> 
+         </div>
+         </div>
+
+      <a href="file:///C:/Users/jorge/OneDrive/Documentos/proyecto_final/formulario.html" target="_blank">Adquiere tu jersey</a>
+      <a href="file:///C:/Users/jorge/OneDrive/Documentos/proyecto_final/redes%20sociales.html" target="_blank">Redes sociales</a>
+      <a href="file:///C:/Users/jorge/OneDrive/Documentos/proyecto_final/correo.html" target="_blank">Correo</a>
+
+    </nav>
+
+  <div class="contenedor"> 
+
+    <main> 
+        <h1>Bienvenidos a la tienda del Barcelona</h1><br><br>
+        <h3>En la tienda oficial del barcelona encontraras todo tipo de material deportivo.</h3><br><br>
+        <h4>El FC Barcelona es el club polideportivo más querido del mundo, una marca reconocida globalmente por su excelencia deportiva, por potenciar siempre los valores del deporte y por manifestar abiertamente una firme vocación social. Fundado en 1899, el FC Barcelona ha construido su legado creyendo en el talento, el esfuerzo y el trabajo en equipo para convertirse en ‘Más que un Club’.</h4>
+
+    </div>
+
+
+       <section class="imagenes">
+    <div class="contenedor-imagenes">
+        <img src="jersey.jpg">
+        <p>Jersey temporada 2024/2025</p>
+    </div>
+     <div class="contenedor-imagenes">
+         <img src="adidas predator.jpg">
+        <p>Tacos predator</p>
+    </div>
+     <div class="contenedor-imagenes">
+         <img src="balon trionda.jpg">
+        <p>Balón trionda</p>
+    </div>
+
+    
+    </section>
+          
+     </main>    
+     
+<footer> 
+    <p>Visita todas nuestras tiendas oficiales </p>
+    <p>&copy Derechos reservados</p>
+</footer>
+
+</body>
+</html> 
